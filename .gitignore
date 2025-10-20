@@ -1,0 +1,61 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets.tf
+secret.tfvars
+*secret*
+*password*
+
+# Database backups
+*.sql
+*.sql.gz
+*.dump
+backups/
+*.sha256
+
+# AWS credentials
+.aws/
+credentials
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Comparison reports
+*comparison*.txt
+*report*.txt
+data_loss_report.md
+
+# Temporary files
+tmp/
+temp/
+*.tmp
