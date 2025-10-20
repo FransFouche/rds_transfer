@@ -1,0 +1,6 @@
+# This file is maintained automatically by "terraform init".
+# Manual edits may be lost in future updates.
+
+# This is an example lock file. After running terraform init,
+# you'll get a real .terraform.lock.hcl file with provider checksums.
+# The actual file should be committed to version control.
